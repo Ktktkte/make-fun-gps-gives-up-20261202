@@ -4,7 +4,7 @@
 
 # Where the GPS Finally Gives Up
 
-A make.fun program entry: one line of text, spoken by a GPS navigation device at the exact moment it gives up on its driver. After forty minutes of being ignored, the device stops pretending the route is the problem and quietly hands the whole mess back to the person holding it — flat, passive-aggressive, and done helping. The program writes that single line to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
+A make.fun program entry: one line of text, spoken by a GPS navigation device at the exact moment it gives up on its driver. After forty minutes of inventing street names, the device confesses the whole route was made up, quits on the spot, and leaves the driver to find their own way home — flat, passive-aggressive, and done helping. The program writes that single line to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
 
 ## Run it
 
